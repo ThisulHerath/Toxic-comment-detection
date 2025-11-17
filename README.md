@@ -17,79 +17,79 @@ This pipeline is suitable for classification problems involving large text datas
 🗂 Pipeline Steps
 1. Handling Missing Values
 
-Loads the dataset (train2.csv)
+✔Loads the dataset (train2.csv)
 
-Removes or imputes missing text fields
+✔Removes or imputes missing text fields
 
-Ensures dataset consistency before preprocessing
+✔Ensures dataset consistency before preprocessing
 
 2. Text Cleaning
 
 Includes:
 
-Lowercasing
+✔Lowercasing
 
-Removing numbers, punctuation, and special characters
+✔Removing numbers, punctuation, and special characters
 
-Normalizing whitespace
+✔Normalizing whitespace
 
 3. Stopwords Removal
 
 Uses:
 
-nltk.stopwords
+✔nltk.stopwords
 
-punkt tokenizer
+✔punkt tokenizer
 
-Ensures that uninformative words are removed to improve model performance.
+✔Ensures that uninformative words are removed to improve model performance.
 
 4. Text Representation – TF-IDF Vectorization
 
-Converts cleaned text into numerical vectors
+✔Converts cleaned text into numerical vectors
 
-Uses TF-IDF to handle high-dimensional sparse text features
+✔Uses TF-IDF to handle high-dimensional sparse text features
 
 5. Dimensionality Reduction (PCA)
 
-Applies Principal Component Analysis (PCA)
+✔Applies Principal Component Analysis (PCA)
 
-Reduces TF-IDF space to a smaller, dense representation
+✔Reduces TF-IDF space to a smaller, dense representation
 
-Speed improves, less overfitting
+✔Speed improves, less overfitting
 
-Saved output: X_reduced_member6.npy
+✔Saved output: X_reduced_member6.npy
 
 6. Handling Class Imbalance
 
-Applies RandomOverSampler to balance target classes before training the SVM model.
+✔Applies RandomOverSampler to balance target classes before training the SVM model.
 
 7. Classification – SVM / LinearSVC
 
-Trains multiple variations:
+✔Trains multiple variations:
 
-Standard SVM
+✔Standard SVM
 
-LinearSVC models
+✔LinearSVC models
 
-With and without resampling
+✔With and without resampling
 
-With hyperparameter tuning using GridSearchCV
+✔With hyperparameter tuning using GridSearchCV
 
-This section identifies the best classifier for text classification tasks.
+✔This section identifies the best classifier for text classification tasks.
 
 8. Model Evaluation
 
 Metrics include:
 
-Accuracy
+✔Accuracy
 
-Precision
+✔Precision
 
-Recall
+✔Recall
 
-F1-score
+✔F1-score
 
-Confusion matrix
+✔Confusion matrix
 
 📁 File Structure
 ├── FULL_PIPELINE.ipynb     # Complete ML/NLP pipeline notebook
@@ -99,36 +99,36 @@ Confusion matrix
 
 🔧 Requirements
 
-Install dependencies before running the notebook:
+✔Install dependencies before running the notebook:
 
-pip install numpy pandas scikit-learn nltk imbalanced-learn
+✔pip install numpy pandas scikit-learn nltk imbalanced-learn
 
 
-Download required NLTK resources:
+✔Download required NLTK resources:
 
-import nltk
-nltk.download('stopwords')
-nltk.download('punkt')
+✔import nltk
+✔nltk.download('stopwords')
+✔nltk.download('punkt')
 
 🚀 How to Run
 
-Clone the repository
+✔Clone the repository
 
-git clone <repo-url>
-cd <repo-folder>
-
-
-Open the notebook
-
-jupyter notebook FULL_PIPELINE.ipynb
+✔git clone <repo-url>
+✔cd <repo-folder>
 
 
-Run each cell in order to reproduce the entire pipeline.
+✔Open the notebook
+
+✔jupyter notebook FULL_PIPELINE.ipynb
+
+
+✔Run each cell in order to reproduce the entire pipeline.
 
 📌 Notes
 
-The notebook is designed for educational + production-like workflows.
+✔The notebook is designed for educational + production-like workflows.
 
-PCA-reduced features are saved externally for reuse.
+✔PCA-reduced features are saved externally for reuse.
 
-You can plug in any text dataset by adjusting the file paths.
+✔You can plug in any text dataset by adjusting the file paths.
